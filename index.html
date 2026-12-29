@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>魔物は現地調達（まもげん）公式サイト</title>
+<meta name="description" content="装備よし。準備よし。肝心の魔物は……現地調達。倒した魔物を仲間にして、3体の編成で次の地へ。Android向けモンスター収集・育成RPG『魔物は現地調達』の公式サイト。">
+<meta name="theme-color" content="#fffaf0">
+<meta property="og:title" content="魔物は現地調達（まもげん）公式サイト">
+<meta property="og:type" content="website">
+<meta property="og:description" content="倒した魔物を仲間にして、3体の編成で次の地へ。Android向けモンスター収集・育成RPG。">
+<link rel="icon" type="image/svg+xml" href="./art/mark.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./art/mincho.woff" as="font" type="font/woff" crossorigin>
+<script defer src="./main.js"></script>
+</head>
+<body id="top">
+<svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <symbol id="x-logo" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M2 2h6.3l5.05 6.8L19.25 2H22l-7.38 8.43L22.85 22h-6.26l-5.64-7.82L4.08 22h-2.8l8.45-9.55L2 2zm3.62 1.76 11.87 16.42h1.86L7.53 3.76H5.62Z"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M6.6 17.4l3.5-7.3 7.3-3.5-3.5 7.3z"/><path fill="currentColor" d="m17.4 6.6-3.5 7.3-3.8-3.8Z" stroke="none"/></symbol>
+  <symbol id="paw" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><ellipse cx="11" cy="7" rx="3.3" ry="5.1" transform="rotate(-13 11 7)"/><ellipse cx="21" cy="7" rx="3.3" ry="5.1" transform="rotate(13 21 7)"/><ellipse cx="4.7" cy="14" rx="3" ry="4.6" transform="rotate(-32 4.7 14)"/><ellipse cx="27.3" cy="14" rx="3" ry="4.6" transform="rotate(32 27.3 14)"/><path d="M16 13c-3.1 0-4.3 2.9-6.3 5.1-1.9 2.1-5.2 3.9-5 7.1.2 3.5 3.5 5.2 6.9 4.1 3.2-1.1 5.6-1.1 8.8 0 3.4 1.1 6.7-.6 6.9-4.1.2-3.2-3.1-5-5-7.1C20.3 15.9 19.1 13 16 13Z"/></g></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7.8 3 2 4v14.5q5.8-1 10 2 4.2-3 10-2V4Q16.2 3 12 6v14.5M5 8q2 0 4 1m6 0q2-1 4-1M5 12q2 0 4 1m6 0q2-1 4-1"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2.6"/><path d="M9 5h6M11 19h2"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c1.7 8.7 3.3 10.3 12 12-8.7 1.7-10.3 3.3-12 12C10.3 15.3 8.7 13.7 0 12 8.7 10.3 10.3 8.7 12 0Z"/></symbol>
+  <symbol id="leaves" viewBox="0 0 62 35"><path d="M2 31Q28 32 56 8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 31Q14 17 29 17Q25 27 8 31M26 26Q28 8 41 5Q40 18 26 26M39 20Q42 5 60 3Q58 15 39 20M16 29Q29 23 42 31Q30 37 16 29M35 23Q48 15 61 20Q51 28 35 23" stroke="none" fill="currentColor"/></symbol>
+  <symbol id="android" viewBox="0 0 26 24"><path d="m4 3 3.5 5.7M22 3l-3.5 5.7"/><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M.5 19a12.5 12.5 0 1 1 25 0Zm6.8-3.6a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 1 0 0 2.6Zm11.4 0a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 1 0 0 2.6Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="sparkles" viewBox="0 0 24 24"><path d="M10 4q.9 8 8 9-7.1 1-8 9-1-8-8-9 7-1 8-9ZM19 1v7m-3.5-3.5h7"/></symbol>
+</defs></svg>
+<header class="masthead paper">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="まもげん 公式サイト トップ">
+      <img src="./art/mark.svg" width="55" height="48" alt="">
+      <strong>まもげん</strong><span>公式サイト</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="サイト内">
+      <a href="#about"><svg><use href="#compass"/></svg>ゲーム紹介</a>
+      <a href="#monsters"><svg><use href="#paw"/></svg>魔物図鑑</a>
+      <a href="#info-section"><svg><use href="#info"/></svg>基本情報</a>
+    </nav>
+    <a class="social" href="https://x.com/shionigiri_game" target="_blank" rel="noopener noreferrer"><svg><use href="#x-logo"/></svg>公式X</a>
+    <button class="burger" type="button" aria-label="メニュー" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-label="魔物は現地調達">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./art/meadow-tall.webp">
+      <img class="land" alt="木槌を手にした新人魔物使いとモフリスが、草原で大きな魔物に追いかけられている" src="./art/meadow.webp" fetchpriority="high">
+    </picture>
+    <div class="hero-copy">
+      <p class="catch">装備よし。準備よし。<br class="tiny">肝心の魔物は……</p>
+      <h1><img alt="魔物は現地調達　まもげん" width="1560" height="520" src="./art/title.webp" fetchpriority="high"></h1>
+      <p class="genre">モンスター収集・育成RPG</p>
+      <p class="ribbon"><span><svg><use href="#android"/></svg>Android版<span class="pipe"></span>開発中</span></p>
+    </div>
+    <a href="#about" class="scroll" aria-label="ゲーム紹介へスクロール"><span>SCROLL</span><i></i></a>
+  </section>
+  <section class="about paper" id="about">
+    <div class="tracks" aria-hidden="true"><svg><use href="#paw"/></svg><svg><use href="#paw"/></svg><svg><use href="#paw"/></svg></div>
+    <div class="section-title">
+      <small>ABOUT</small>
+      <h2><svg><use href="#leaves"/></svg>ゲーム紹介<svg><use href="#leaves"/></svg></h2>
+    </div>
+    <div class="feature">
+      <div class="scene" id="scene">
+        <img class="scene-art" width="1280" height="768" src="./art/Companions.webp" alt="木陰でひと休みするモフリス、コロガネ、サジリ">
+        <div class="team" hidden>
+          <img src="./art/mof.webp" alt="モフリス">
+          <img src="./art/Kiriruk.webp" alt="キリルク">
+          <img src="./art/Amarine.webp" alt="アマリネ">
+        </div>
+        <div class="training" hidden>
+          <img src="./art/Ruvel.webp" alt="ルヴェル">
+          <svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+        </div>
+      </div>
+      <div class="feature-body">
+        <div class="switches" role="group" aria-label="遊び方を選ぶ">
+          <button type="button" aria-pressed="true"><svg><use href="#paw"/></svg>捕獲</button>
+          <button type="button" aria-pressed="false"><svg><use href="#compass"/></svg>編成</button>
+          <button type="button" aria-pressed="false"><svg><use href="#sparkles"/></svg>育成</button>
+        </div>
+        <div class="chapters" aria-live="polite">
+          <div><h3>さっきの敵が、<br>次の仲間に。</h3><p>あなたは今日、旅に出たばかりの魔物使い。草原や森で出会った魔物を倒すと、仲間になることがあります。</p><p>出会える魔物は全119種。同じ種族でも、素質や因子は一体ずつ違います。</p></div>
+          <div hidden><h3>どの3体と、<br>次の探索に出る？</h3><p>異なる種族の魔物を3体選んだら、あとはオートバトル。残りのHPを引き継いで、5連戦を勝ち抜きます。</p><p>先手を取るか、回復で粘るか。強敵に出会ったら、仲間の組み合わせを変えてみよう。</p></div>
+          <div hidden><h3>得意技を、<br>仲間から仲間へ。</h3><p>何度も同じ種族を捕まえると、種族研究が進みます。研究で磨いたスキルは、ほかの魔物にも伝承できます。</p><p>生まれ持った固有スキルに、最大3つの伝承スキル。お気に入りの一体をどう育てるかは、あなた次第。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="monsters" class="bestiary">
+    <div class="section-title">
+      <small>BESTIARY</small>
+      <h2><svg><use href="#leaves"/></svg>魔物図鑑<svg><use href="#leaves"/></svg></h2>
+    </div>
+    <p class="subhead">最初のエリア「フェルナディア平原」で<br class="small">出会える魔物をピックアップ。</p>
+    <div class="ledger paper">
+      <div class="plates">
+        <div class="animal"><div class="dial"></div><img id="portrait" src="./art/mof.webp" alt="モフリス" width="500" height="390" loading="lazy"></div>
+        <div class="data" aria-live="polite" aria-atomic="true">
+          <div class="meta"><span id="serial">No.001</span><span id="gem" data-gem="翠">翠珠</span></div>
+          <h3 id="name">モフリス</h3>
+          <p class="place"><svg><use href="#pin"/></svg><span id="habitat">風渡る草原</span></p>
+          <p id="note">長い耳とふたまたのしっぽが目印。ふわふわの毛に隠れた短い足で、草原を一気に駆け抜ける。</p>
+          <div class="talent"><span>固有スキル</span><strong id="skill">逃げ足</strong></div>
+          <p id="effect">自分か仲間が通常攻撃を受けると、モフリスの素早さが上がる。</p>
+        </div>
+      </div>
+      <div class="options" role="group" aria-label="魔物を選ぶ"></div>
+    </div>
+  </section>
+  <section class="spec paper" id="info-section">
+    <div class="section-title">
+      <small>INFORMATION</small>
+      <h2><svg><use href="#leaves"/></svg>基本情報<svg><use href="#leaves"/></svg></h2>
+    </div>
+    <div class="spec-inner">
+      <img class="miniart" width="1280" height="768" loading="lazy" src="./art/Journey.webp" alt="冒険の仲間たちと眺める夕焼け">
+      <dl>
+        <div><dt>タイトル</dt><dd>魔物は現地調達</dd></div>
+        <div><dt>ジャンル</dt><dd>モンスター収集・育成RPG</dd></div>
+        <div><dt>対応OS</dt><dd>Android</dd></div>
+        <div><dt>配信状況</dt><dd>開発中</dd></div>
+      </dl>
+    </div>
+    <a class="follow" href="https://x.com/shionigiri_game" target="_blank" rel="noopener noreferrer"><svg><use href="#x-logo"/></svg>公式Xで開発の様子を見る</a>
+  </section>
+</main>
+<footer><a href="#top"><img src="./art/mark.svg" alt="">ページの先頭へ</a><small>© 魔物は現地調達</small></footer>
+</body>
+</html>

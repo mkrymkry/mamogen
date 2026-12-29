@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 74" preserveAspectRatio="none">
+<defs><filter id="a" x="-25%" y="-100%" width="150%" height="300%"><feTurbulence type="fractalNoise" baseFrequency=".095 .24" numOctaves="3" seed="23" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="19" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<path fill="#fff" filter="url(#a)" d="M-20 21Q50 19 120 24T232 26Q319 24 385 32T554 32T748 20L840 22V95H-20z"/></svg>
