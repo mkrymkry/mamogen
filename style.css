@@ -253,3 +253,14 @@ footer small{font-size:.85rem;letter-spacing:.07em;color:#efe6ce;margin-top:1.1r
  .hero-copy{top:4.3%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Contact and legal links */
+.support a{color:var(--dark);text-decoration:underline;text-underline-offset:.25em;text-decoration-color:#b39251;overflow-wrap:anywhere}
+.support a:hover{text-decoration-color:currentColor}
+.legal{display:flex;align-items:center;justify-content:center;gap:0 2rem;flex-wrap:wrap}
+.legal a{min-height:44px;justify-content:center}
+.legal a:hover,.legal a:focus-visible{color:#ffe5a0;text-decoration:underline;text-underline-offset:.3em}
+@media(max-width:1040px) and (min-width:801px),(max-width:448px){
+ .support{grid-template-columns:100%;row-gap:.25rem}
+}
+@media(max-width:430px){.legal{flex-direction:column}footer small{margin-top:.35rem}}
